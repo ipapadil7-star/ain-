@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Omni-Suite",
+  "description": "A comprehensive AI workspace featuring Real-time Voice (Live API), High-Fidelity Image Generation (Gemini 3 Pro), Image Editing, Search Grounding, and Advanced Reasoning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
